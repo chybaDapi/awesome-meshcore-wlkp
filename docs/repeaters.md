@@ -24,10 +24,10 @@ kraju, należy ustawić `hello`.
 
 
 ## Regiony
-W Wielkopolskiej Sieci MeshCore aktywnie wykorzystujemy regiony. Aby sieć mogła działać poprawnie, jako operator repeatera powinieneś skonfigurować na swoim urządzeniu obsługę regionu `#wlkp`.
+W Wielkopolskiej Sieci MeshCore aktywnie wykorzystujemy regiony. Aby sieć mogła działać poprawnie, jako operator repeatera powinieneś skonfigurować na swoim urządzeniu obsługę regionów `wlkp`, `zachod` oraz `pl`.
 
 1. W aplikacji MeshCore, po zalogowaniu do repeatera, z dolnego menu wybierz pozycję "Settings".
 2. Znajdź pozycję "Manage Regions", a następnie w prawym górnym roku wybierz ikonę "+".
-3. Dodaj region "wlkp" i zatwierdź "ptaszkiem". Uwaga! Wielkość liter MA znaczenie!
+3. Dodaj regiony `wlkp`, `zachod` oraz `pl` i zatwierdź "ptaszkiem". Uwaga! Wielkość liter MA znaczenie!
 4. Przy nowo utworzonym regionie kliknij trzy kropeczki i wybierz opcję "Allow Flood".
 5. Zapisz zmiany klikając "ptaszka" w prawym górnym rogu.
