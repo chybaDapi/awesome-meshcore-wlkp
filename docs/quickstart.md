@@ -6,7 +6,7 @@ Jeśli dołączasz jako posiadacz urządzenia typu companion:
 
 1. Upewnij się, że ustawiony preset to EU/UK Narrow ([zobacz szczegóły](/presets)).
 2. Dołącz do kanałów używanych w Wielkopolsce ([lista kanałów](/channels)).
-3. Ustaw region `pl` dla kanału `public` oraz `wlkp` dla pozostałych kanałów, szczególnie `#wlkp` ([zobacz instrukcję](/regions/#konfiguracja-regionu-dla-wiadomosci)).
+3. Ustaw region `pl` dla kanału `public`, `zachod` dla kanału `#zachod` oraz `wlkp` dla pozostałych kanałów, szczególnie `#wlkp` ([zobacz instrukcję](/regions/#konfiguracja-regionu-dla-wiadomosci)).
 
 <details><summary>Szczegółowa instrukcja krok po kroku</summary>
     <ol>
@@ -37,7 +37,7 @@ Jeśli dołączasz jako posiadacz urządzenia typu companion:
                <li>Otwórz menu, klikając ikonę trzech kropek w prawym górnym rogu i wybierz opcję "Set Region Scope/Ustaw zakres regionu".</li>
                <li>W prawym górnym rogu wybierz "+", dodaj region `wlkp` i zapisz "ptaszkiem" w prawym górnym rogu. Hasztag i wielkość znaków mają znaczenie!</li>
                <li>Po zapisaniu zmian aplikacja przeniesie Cię do ekranu "Select Region/Wybierz region". Wybierz `wlkp` klikając w niego.</li>
-               <li>Powtórz dla pozostałych kanałów ustawiając region zgodnie z [listą](/channels).</li>
+               <li>Powtórz dla pozostałych kanałów ustawiając regiony zgodnie z [listą](/channels).</li>
             </ol>
         </li>
     </ol>
@@ -50,7 +50,7 @@ Jeśli jesteś właścicielem repeatera:
 
 1. Upewnij się, że ustawiony preset odpowiada używanemu w Wielkopolsce - EU/UK Narrow ([zobacz szczegóły](/presets)).
 2. Zsynchronizuj czas (i pamiętaj, by robić to każdorazowo po odłączeniu zasilania): po zalogowaniu do repeatera przejdź do ustawień (`settings`), a następnie wybierz `Sync Clock`.
-3. Dodaj do repeatera regiony `wlkp` i `pl` ([zobacz instrukcję](/regions/#konfiguracja-repeatera)).
+3. Dodaj do repeatera regiony `wlkp`, `zachod` i `pl` ([zobacz instrukcję](/regions/#konfiguracja-repeatera)).
 4. Ustaw długość prefixu w advertach na 3 bajty.
 5. *(opcjonalnie)* Ustaw dane właściciela repeatera: po zalogowaniu do repeatera przejdź do ustawień (`settings`), a następnie wybierz `Owner Info`.
 
@@ -81,6 +81,8 @@ Jeśli jesteś właścicielem repeatera:
                 <li>Znajdź pozycję "Manage Regions/Zarządzaj regionami", a następnie w prawym górnym roku wybierz ikonę "+".</li>
                 <li>Dodaj region "wlkp" i zatwierdź "ptaszkiem". Uwaga! Wielkość liter MA znaczenie!</li>
                 <li>Przy nowo utworzonym regionie kliknij trzy kropeczki i wybierz opcję "Allow Flood/Zezwól na flood".</li>
+                <li>Dodaj region "zachod" i zatwierdź "ptaszkiem". Uwaga! Wielkość liter MA znaczenie!</li>
+                <li>Przy nowo utworzonym regionie kliknij trzy kropeczki i wybierz opcję "Allow Flood/Zezwól na flood".</li>
                 <li>Dodaj region "pl" i zatwierdź "ptaszkiem". Uwaga! Wielkość liter MA znaczenie!</li>
                 <li>Przy nowo utworzonym regionie kliknij trzy kropeczki i wybierz opcję "Allow Flood/Zezwól na flood".</li>
                 <li>Zapisz zmiany klikając "ptaszka" w prawym górnym rogu.</li>
@@ -110,4 +112,8 @@ Jeśli jesteś właścicielem repeatera:
 
 Jeśli jesteś właścicielem Bota:
 
-1. Upewnij się, że wysyłane przez niego wiadomości są ograniczone do regionu `wlkp`: podłącz companiona wykorzystywanego przez bota do komputera, wejdź na https://app.meshcore.nz/ i skonfiguruj region `wlkp` dla kanałów podobnie, jak w przypadku companionów.
+1. Upewnij się, że wysyłane przez niego wiadomości są ograniczone do regionu `wlkp` oraz opcjonalnie  `zachod`.
+```
+flood_scopes = wlkp, zachod
+outgoing_flood_scope_override = wlkp
+```
